@@ -1,0 +1,5 @@
+google-genai==1.75.0
+google-cloud-core==2.6.0
+streamlit==1.35.0
+google-adk==2.0.0
+dotenv==0.9.9
